@@ -56,7 +56,20 @@ namespace _01_Sortowania
             }
         }
 
-
+        public static void InsertionSort(int[] tab)
+        {
+            for(int i = 1;i < tab.Length; i++)
+            {
+                int klucz = tab[i];
+                int j = i - 1;
+                while(j >= 0 && tab[j] > klucz)
+                {
+                    tab[j + 1] = tab[j];
+                    j--;
+                }
+                tab[j + 1] = klucz;
+            }
+        }
 
 
 

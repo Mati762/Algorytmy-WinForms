@@ -27,6 +27,9 @@ namespace _01_Sortowania
                 case "Sortowanie przez wybieranie":
                     Sortowania.SelectionSort(tab); 
                     break;
+                case "Sortowanie przez wstawianie":
+                    Sortowania.InsertionSort(tab);
+                    break;
             }
 
             MessageBox.Show("Posortowana tablica: " + string.Join(" ", tab));
