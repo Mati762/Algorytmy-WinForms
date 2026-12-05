@@ -28,12 +28,55 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            txtLiczby = new TextBox();
+            btnSortuj = new Button();
+            cmbAlgorytmy = new ComboBox();
+            SuspendLayout();
+            // 
+            // txtLiczby
+            // 
+            txtLiczby.Location = new Point(67, 90);
+            txtLiczby.Name = "txtLiczby";
+            txtLiczby.Size = new Size(191, 27);
+            txtLiczby.TabIndex = 0;
+            // 
+            // btnSortuj
+            // 
+            btnSortuj.Location = new Point(117, 190);
+            btnSortuj.Name = "btnSortuj";
+            btnSortuj.Size = new Size(94, 29);
+            btnSortuj.TabIndex = 1;
+            btnSortuj.Text = "Sortuj";
+            btnSortuj.UseVisualStyleBackColor = true;
+            btnSortuj.Click += btnSortuj_Click;
+            // 
+            // cmbAlgorytmy
+            // 
+            cmbAlgorytmy.FormattingEnabled = true;
+            cmbAlgorytmy.Items.AddRange(new object[] { "Sortowanie bąbelkowe" });
+            cmbAlgorytmy.Location = new Point(386, 90);
+            cmbAlgorytmy.Name = "cmbAlgorytmy";
+            cmbAlgorytmy.Size = new Size(227, 28);
+            cmbAlgorytmy.TabIndex = 2;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(cmbAlgorytmy);
+            Controls.Add(btnSortuj);
+            Controls.Add(txtLiczby);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private TextBox txtLiczby;
+        private Button btnSortuj;
+        private ComboBox cmbAlgorytmy;
     }
 }
