@@ -53,7 +53,7 @@
             // cmbAlgorytmy
             // 
             cmbAlgorytmy.FormattingEnabled = true;
-            cmbAlgorytmy.Items.AddRange(new object[] { "Sortowanie bąbelkowe" });
+            cmbAlgorytmy.Items.AddRange(new object[] { "Sortowanie bąbelkowe", "Sortowanie przez wybieranie" });
             cmbAlgorytmy.Location = new Point(386, 90);
             cmbAlgorytmy.Name = "cmbAlgorytmy";
             cmbAlgorytmy.Size = new Size(227, 28);

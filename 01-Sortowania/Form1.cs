@@ -9,9 +9,26 @@ namespace _01_Sortowania
 
         private void btnSortuj_Click(object sender, EventArgs e)
         {
-            String tekst = txtLiczby.Text;
-            int[] tab = Sortowania.Konwertuj(tekst);
-            Sortowania.BubbleSort(tab);
+            if (cmbAlgorytmy.SelectedItem == null)
+            {
+                MessageBox.Show("Wybierz algorytm z listy!");
+                return;
+            }
+
+            int[] tab = Sortowania.Konwertuj(txtLiczby.Text);
+
+            string wybranyAlgorytm = cmbAlgorytmy.SelectedItem.ToString();
+
+            switch (wybranyAlgorytm)
+            {
+                case "Sortowanie bąbelkowe":
+                    Sortowania.BubbleSort(tab);
+                    break;
+                case "Sortowanie przez wybieranie":
+                    Sortowania.SelectionSort(tab); 
+                    break;
+            }
+
             MessageBox.Show("Posortowana tablica: " + string.Join(" ", tab));
         }
     }

@@ -38,7 +38,23 @@ namespace _01_Sortowania
             }
         }
 
-
+        public static void SelectionSort(int[] tab)
+        {
+            for (int i = 0; i <= tab.Length - 1; i++)
+            {
+                int minInd = i;
+                for (int j = i + 1; j < tab.Length; j++)
+                {
+                    if (tab[j] < tab[minInd])
+                    {
+                        minInd = j;
+                    }
+                }
+                int tmp = tab[i];
+                tab[i] = tab[minInd];
+                tab[minInd] = tmp;
+            }
+        }
 
 
 
