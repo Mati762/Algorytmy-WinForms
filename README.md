@@ -6,7 +6,7 @@ Implementacja i wizualizacja algorytmów oraz struktur danych w środowisku .NET
 
 * **01-Sortowania** – aplikacja okienkowa do testowania algorytmów sortowania:
   * [x] Sortowanie bąbelkowe (Bubble Sort)
-  * [ ] Sortowanie przez wstawianie (Insertion Sort)
+  * [x] Sortowanie przez wstawianie (Insertion Sort)
   * [ ] Sortowanie przez wybieranie (Selection Sort)
   * [ ] Sortowanie szybkie (QuickSort)
   * [ ] Sortowanie przez scalanie (Merge Sort)
