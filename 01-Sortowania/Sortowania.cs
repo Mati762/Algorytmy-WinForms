@@ -71,7 +71,72 @@ namespace _01_Sortowania
             }
         }
 
+        public static void MergeSort(int[] tab)
+        {
+            if (tab == null || tab.Length <= 1) return;
+            MergeSort(tab, 0, tab.Length - 1);
+        }
 
+        private static void MergeSort(int[] tab, int lewy, int prawy)
+        {
+            if (lewy < prawy)
+            {
+                int srodek = (lewy + prawy) / 2;
+                MergeSort(tab, lewy, srodek);
+                MergeSort(tab, srodek + 1, prawy);
+                Scal(tab, lewy, srodek, prawy);
+            }
+        }
+
+        private static void Scal(int[] tab, int lewy, int srodek, int prawy)
+        {
+            int n1 = srodek - lewy + 1;
+            int n2 = prawy - srodek;
+
+            int[] L = new int[n1];
+            int[] R = new int[n2];
+
+            for (int i = 0; i < n1; i++)
+            {
+                L[i] = tab[lewy + i];
+            }
+
+            for (int j = 0; j < n2; j++)
+            {
+                R[j] = tab[srodek + 1 + j];
+            }
+
+            int iL = 0, iR = 0, k = lewy;
+
+            while (iL < n1 && iR < n2)
+            {
+                if (L[iL] <= R[iR])
+                {
+                    tab[k] = L[iL];
+                    iL++;
+                }
+                else
+                {
+                    tab[k] = R[iR];
+                    iR++;
+                }
+                k++;
+            }
+
+            while (iL < n1)
+            {
+                tab[k] = L[iL];
+                iL++;
+                k++;
+            }
+
+            while (iR < n2)
+            {
+                tab[k] = R[iR];
+                iR++;
+                k++;
+            }
+        }
 
 
 

@@ -30,6 +30,9 @@ namespace _01_Sortowania
                 case "Sortowanie przez wstawianie":
                     Sortowania.InsertionSort(tab);
                     break;
+                case "Sortowanie przez scalanie":
+                    Sortowania.MergeSort(tab);
+                    break;
             }
 
             MessageBox.Show("Posortowana tablica: " + string.Join(" ", tab));
