@@ -8,10 +8,10 @@ Implementacja i wizualizacja algorytmów oraz struktur danych w środowisku .NET
   * [x] Sortowanie bąbelkowe (Bubble Sort)
   * [x] Sortowanie przez wstawianie (Insertion Sort)
   * [x] Sortowanie przez wybieranie (Selection Sort)
-  * [ ] Sortowanie szybkie (QuickSort)
-  * [ ] Sortowanie przez scalanie (Merge Sort)
+  * [x] Sortowanie przez scalanie (Merge Sort)
   * [ ] Sortowanie przez kopcowanie (Heap Sort)
   * [ ] Sortowanie przez zliczanie (Counting Sort)
+  * [ ] Sortowanie szybkie (QuickSort)
 * **02-DrzewoBinarne** – operacje na drzewie binarnym
 * **03-Listy** – listy jednokierunkowe i dwukierunkowe
 
